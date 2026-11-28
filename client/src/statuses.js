@@ -14,6 +14,6 @@ export const transitions = {
   new: ['confirmed', 'cancelled'],
   confirmed: ['active', 'cancelled'],
   active: ['completed'],
-  completed: [],
-  cancelled: []
+  completed: ['active'],
+  cancelled: ['new']
 }

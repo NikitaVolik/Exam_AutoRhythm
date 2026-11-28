@@ -143,6 +143,7 @@ export default function AdminPage() {
             <label className="field">
               <span>Статус (сохраняется сразу)</span>
               <select
+                className="status-badge"
                 value={item.status}
                 disabled={savingId !== null || !transitions[item.status]?.length}
                 onChange={event => saveStatus(item.id, event.target.value)}

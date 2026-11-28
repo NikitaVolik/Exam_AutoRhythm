@@ -41,7 +41,7 @@ export default function Dashboard({ user }) {
             <p>{item.car_model}</p>
             <p>{item.description}</p>
             <p>{item.visit_date}</p>
-            <p>Статус: {statusLabel(item.status)}</p>
+            <p>Статус: <span className="status-badge">{statusLabel(item.status)}</span></p>
           </AutoCard>
         ))}
       </div>

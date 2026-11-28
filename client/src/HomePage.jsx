@@ -12,7 +12,7 @@ export default function HomePage({ user }) {
         <div className="stack">
           <h1>АвтоРитм</h1>
           <p>Запись автомобилей в сервис и отслеживание статуса работ.</p>
-          <a className="btn" href={user ? "/new" : "/login"}>
+          <a className="btn" href={user ? "/new" : "/login?next=/new"}>
             Записать автомобиль
           </a>
         </div>
@@ -25,7 +25,7 @@ export default function HomePage({ user }) {
             <article className="card stack" key={name}>
               <img className="card-image" src={"/images/" + image} alt="" />
               <h3>{name}</h3>
-              <a href={user ? "/new" : "/login"}>Записаться</a>
+              <a href={user ? "/new" : "/login?next=/new"}>Записаться</a>
             </article>
           ))}
         </div>

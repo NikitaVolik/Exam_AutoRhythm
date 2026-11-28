@@ -244,8 +244,8 @@ app.patch("/api/admin/items/:id/status", auth, admin, async (req, res) => {
     new: ['confirmed', 'cancelled'],
     confirmed: ['active', 'cancelled'],
     active: ['completed'],
-    completed: [],
-    cancelled: []
+    completed: ['active'],
+    cancelled: ['new']
   }
 
   const id = Number(req.params.id)
